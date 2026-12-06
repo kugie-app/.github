@@ -2,11 +2,11 @@
 
 **Built from the inside.**
 
-Kugie is the embedded tech team for Indonesian lifestyle and F&B brands. We sit inside your team, run the full digital stack, and stay for the long term. Not a vendor. Not a one-off website shop.
+Kugie builds owned e-commerce stores for Indonesian brands. Orbit is the store, loyalty, payments and traffic, in one admin you keep.
 
 Kugie is the brand of [PT Semesta Solusi Digital](https://semestasolusidigital.com), founded by Setasena Randata (CEO) and Gerald Akbar (CTO).
 
-[kugie.app](https://kugie.app) · [Work](https://kugie.app/work) · [Products](https://kugie.app/products) · [Pricing](https://kugie.app/pricing) · [partnership@kugie.app](mailto:partnership@kugie.app)
+[kugie.app](https://kugie.app) · [Work](https://kugie.app/work) · [Products](https://kugie.app/products) · [Pricing](https://kugie.app/pricing) · [company@kugie.app](mailto:company@kugie.app)
 
 ## What we run for a brand
 
@@ -47,4 +47,4 @@ Our team has shipped products at Traveloka, Google, and BCA. That experience is 
 
 ## Contact
 
-[Start the assessment](https://kugie.app/contact/work) · [partnership@kugie.app](mailto:partnership@kugie.app) · [Instagram](https://instagram.com/kugie.app) · [LinkedIn](https://www.linkedin.com/company/kugie) · [Dribbble](https://dribbble.com/kugie)
+[Start the assessment](https://kugie.app/contact/work) · [company@kugie.app](mailto:company@kugie.app) · [Instagram](https://instagram.com/kugie.app) · [LinkedIn](https://www.linkedin.com/company/kugie) · [Dribbble](https://dribbble.com/kugie)
